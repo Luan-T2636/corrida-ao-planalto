@@ -1,0 +1,336 @@
+{
+  "schema_version": 1,
+  "fps": 24,
+  "canvas": [
+    256,
+    256
+  ],
+  "directions": {
+    "0": "right",
+    "1": "front/down",
+    "2": "left",
+    "3": "back/up"
+  },
+  "characters": {
+    "0": "Lula",
+    "1": "Bolsonaro",
+    "2": "Cury",
+    "3": "Renan",
+    "4": "Alexandre",
+    "5": "Trump",
+    "6": "Dilma",
+    "7": "Flavio",
+    "8": "Putin",
+    "9": "Xi"
+  },
+  "cycles": [
+    {
+      "who": 6,
+      "character": "Dilma",
+      "outfit_id": 0,
+      "outfit": "Presidencial",
+      "direction": 1,
+      "frame_count": 14,
+      "fps": 24,
+      "duration_seconds": 0.5833333333333334,
+      "framepaths": [
+        "animations/6/0/1/00.png",
+        "animations/6/0/1/01.png",
+        "animations/6/0/1/02.png",
+        "animations/6/0/1/03.png",
+        "animations/6/0/1/04.png",
+        "animations/6/0/1/05.png",
+        "animations/6/0/1/06.png",
+        "animations/6/0/1/07.png",
+        "animations/6/0/1/08.png",
+        "animations/6/0/1/09.png",
+        "animations/6/0/1/10.png",
+        "animations/6/0/1/11.png",
+        "animations/6/0/1/12.png",
+        "animations/6/0/1/13.png"
+      ],
+      "source": "Parte-2.mp4",
+      "status": "FINAL_EXTRACTED",
+      "source_start_frame": 103,
+      "source_end_frame_exclusive": 117,
+      "source_crop": [
+        0,
+        8,
+        156,
+        207
+      ],
+      "uniform_scale": 1.0,
+      "selection": {
+        "start": 43,
+        "end_exclusive": 57,
+        "frames": 14,
+        "duration_seconds": 0.5833333333333334,
+        "score": 0.0038037167687434703,
+        "pose_error": 0.003338846378028393,
+        "movement": 0.01835465431213379
+      },
+      "anchor_shifts": [
+        [
+          -3,
+          0
+        ],
+        [
+          -3,
+          0
+        ],
+        [
+          -2,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          -1
+        ],
+        [
+          5,
+          -1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          -3,
+          0
+        ],
+        [
+          -3,
+          0
+        ],
+        [
+          -3,
+          0
+        ]
+      ],
+      "limitations": [
+        "Source-generated faces/details vary slightly; automatic seam selection reviewed on contact sheet."
+      ],
+      "body_direction_stable": true,
+      "outfit_reference_checked": true,
+      "identity_reference_checked": true,
+      "sha256": [
+        "7ef6c8ebbea9c09e8eff6afc3164d57a4a639dc524597bddedb307ef85482e1d",
+        "fe0ca3db8912318f00b983081fb95adaef90003ebd1937495f2689915a8d190b",
+        "bcb8011396f4c7adc20ee3a705078f390aa7e24ddd0ad38b29f27d080c4db4e1",
+        "d3b6974537ca6e41ace10f8ad3abe24b02aaacf0085e3694558cfbe928fb15c8",
+        "5f0d17a3bbd24400d48ef24a3c96dbc6e7c36e2b49e0172781b04c99b09573e1",
+        "ad69f2a9185b06e99774a6f21338f0e4f16c41308b1dfb7c63a7c90e658376c4",
+        "4ce3defdf6f8adf4e54fa0b3fe11e7d9d38aa3b1816ccd47310a4dcdbb3d65d4",
+        "9859cf9e05b0ea55d116d706239e223cb4e72082aecc60277c0bd877ae7435ae",
+        "6e7789dc4fd86b2a61b9a0bcb483d89c88014490b1d8ad81d9e10542b2653429",
+        "9f5cc9fec5644f5de11c27bc4492dc8675609c147850ae642223e5b1735ef2d5",
+        "ca80d793382286e7e2bd8b4f3f14cd3c91009f32eadc7a4977960fc800c10a07",
+        "9a6924aaa4e4439088c7d0b9bd458ba90713ac8eff8cbd00e0592ceb5eb39e87",
+        "54cea8c4c3ec8ae2631986070714d163c2627e46b8fd8ab9dc337e71a05a9f63",
+        "727cf4c97ceee969660cb2163717e5d9112ca5009c3543c20584327a3584dc0d"
+      ]
+    },
+    {
+      "who": 9,
+      "character": "Xi",
+      "outfit_id": 1,
+      "outfit": "Zhongshan",
+      "direction": 0,
+      "frame_count": 14,
+      "fps": 24,
+      "duration_seconds": 0.5833333333333334,
+      "framepaths": [
+        "animations/9/1/0/00.png",
+        "animations/9/1/0/01.png",
+        "animations/9/1/0/02.png",
+        "animations/9/1/0/03.png",
+        "animations/9/1/0/04.png",
+        "animations/9/1/0/05.png",
+        "animations/9/1/0/06.png",
+        "animations/9/1/0/07.png",
+        "animations/9/1/0/08.png",
+        "animations/9/1/0/09.png",
+        "animations/9/1/0/10.png",
+        "animations/9/1/0/11.png",
+        "animations/9/1/0/12.png",
+        "animations/9/1/0/13.png"
+      ],
+      "source": "Parte-2.mp4",
+      "status": "FINAL_EXTRACTED",
+      "source_start_frame": 677,
+      "source_end_frame_exclusive": 691,
+      "source_crop": [
+        1100,
+        60,
+        1344,
+        380
+      ],
+      "uniform_scale": 0.7420494699646644,
+      "selection": {
+        "start": 5,
+        "end_exclusive": 19,
+        "frames": 14,
+        "duration_seconds": 0.5833333333333334,
+        "score": 0.003873001696774736,
+        "pose_error": 0.0037457456346601248,
+        "movement": 0.024604519829154015
+      },
+      "anchor_shifts": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "limitations": [
+        "Source-generated faces/details vary slightly; automatic seam selection reviewed on contact sheet."
+      ],
+      "body_direction_stable": true,
+      "outfit_reference_checked": true,
+      "identity_reference_checked": true,
+      "sha256": [
+        "5f5d2092b19c087ed5779cba55dc2384f1751c2a38a3dd73b5a5e466ae7e511a",
+        "d17cb16051ab1d0ef258210c4eff830a64f30c20daee668a6252a3a25fb8321b",
+        "f97472cab97e75eb6b53da840444f09e79c7b1d908d4a3bdaacf2a752d4f8e75",
+        "4b376209634e843fc86a9964bf002aba97f846941810e60c000ce49853cc1add",
+        "34a455d60b9386475273438089ee005a511ee5494ecef0f96139436f99c647a4",
+        "557e5a8efceb42a19eaa97be27078cecdff67e577c78a9c9844fc3a85b3523f3",
+        "a128e5f2b0299b661f4532222752ff66a96d78d7ffd2ff4604d3043a48da7c1a",
+        "89a1c923182dc9b2db1a6f34d318898fe8c515b29f9e23a434b07c04f9d94ad5",
+        "21fb8ef601e6de082c5fb68781e04f1b003948748341f1f319b53e46f16cd16b",
+        "f715a855c156e0164312490c2c8b6498c69bbc11d605fcdecc7c095c1402e1a6",
+        "c1e009a0a42782a076cbb23fe349541892e285174824c2ffc8dbec2c9669317c",
+        "a77844815ce34fd5920b7466d34060b2cfc238b7e9118cd22142dc4283470ff7",
+        "0ad1ac7b2bbfa0a20a7ef2263d2349c227947e609f2e6a80d8bdcd1696b8cda8",
+        "6374b11772a275ed16066d3df69980075bd5005279cb0a2f692eaea01c01cccc"
+      ]
+    }
+  ],
+  "review_candidates": [],
+  "unsupported": [
+    {
+      "who": 0,
+      "character": "Lula",
+      "reason": "Rejected key damage and disputed side/back direction; use fallback."
+    },
+    {
+      "who": 1,
+      "character": "Bolsonaro",
+      "reason": "Rejected key damage; disputed side clip not mapped to left or back."
+    },
+    {
+      "who": 2,
+      "character": "Cury",
+      "reason": "Identity recognizable; mixed outfit does not match approved catalogue. No numeric mapping."
+    },
+    {
+      "who": 3,
+      "character": "Renan",
+      "reason": "Rejected background/key damage."
+    },
+    {
+      "who": 4,
+      "character": "Alexandre",
+      "reason": "No reliable distinct run found; never substitute Putin."
+    },
+    {
+      "who": 5,
+      "character": "Trump",
+      "reason": "Rejected background/key damage."
+    }
+  ],
+  "notes": [
+    "Only observed poses; no mirroring, rigging, generated or invented views.",
+    "Outfit IDs and names from supplied Outfits.java. All cycles are extraction candidates, not certified exact reference-art matches.",
+    "Unavailable views/outfits are omitted; retain existing rig fallback."
+  ],
+  "finalized": true,
+  "already_integrated": [
+    {
+      "who": 7,
+      "outfit_id": 1,
+      "direction": 2,
+      "character": "Flavio",
+      "frame_count": 14
+    },
+    {
+      "who": 8,
+      "outfit_id": 1,
+      "direction": 2,
+      "character": "Putin",
+      "frame_count": 14
+    }
+  ],
+  "final_review": "All 28 indexed frames visually checked on full contact sheets: complete heads, torsos and legs; no dark background plates, no pose mirroring, stable direction. Dilma front/down; Xi right with stable three-quarter head."
+}
