@@ -1,0 +1,35 @@
+VALIDAÇÃO — CORRIDA AO PLANALTO 2.2
+
+EXECUTADO
+- Compilação dos fontes de produção e dos testes com alvo Java 8 (classe 52).
+- RulesCheck: 180.089 verificações de geometria, caminhos seguros e regras,
+  em 20 sementes para cada uma das três pistas e nas quatro fases do mapa.
+- ReleaseCheck: 6.164 verificações dos nove personagens, perfis anteriores,
+  tipos de armadilha, posição real na parede, revelação por quatro segundos,
+  reativação, perigo enquanto visível, retorno antes do desafio e snapshots.
+- StoreCheck: 58 verificações de compra, cancelamento, inventário, equipar,
+  ações pelo mouse em componentes renderizados, persistência e falha de gravação.
+- UpdateCheck: 25 verificações de menus, progresso e movimento real.
+- NetworkCheck: 924 verificações em servidor e três clientes TCP locais,
+  nas três pistas, incluindo movimento, estados iguais e desconexão.
+- NetworkRosterCheck: Xi Jinping, Trump e Renan em três clientes reais;
+  quarto bot sem duplicação; revelação e ocultação transmitidas aos clientes;
+  rejeição explicada de cliente da versão antiga.
+- MenuNetworkCheck: criar/entrar pelo menu, sala, corrida, prêmio salvo
+  sem duplicação e fechamento do anfitrião.
+- ThemeCheck: seleção, quatro participantes, falas fictícias e narrador.
+- Checks: 60 mapas; os três bots concluíram em todos os mapas testados.
+- BeltCheck: 37.126 amostras de posições livres nas esteiras.
+- ReleaseCheck, StoreCheck e NetworkRosterCheck repetidos usando o JAR
+  final antes das classes de teste no classpath e seus recursos empacotados.
+- Prévias renderizadas pelo próprio código Java2D desta versão.
+
+LIMITES
+A tentativa de abrir uma janela interativa neste ambiente não foi concluída:
+o Java instalado não dispõe do componente nativo gráfico libawt_xawt.so.
+A instalação desse componente também não estava disponível neste ambiente.
+Assim, não foi realizado teste manual em janela nem teste no Windows.
+Os testes de rede usaram processos/clientes locais; não máquinas físicas distintas.
+As prévias e o GIF são renderizações do jogo, não gravações de partida humana.
+As simulações aprovadas não substituem o teste de diversão e dificuldade pelo jogador.
+Não foram gerados nem adicionados áudios de voz nesta versão.

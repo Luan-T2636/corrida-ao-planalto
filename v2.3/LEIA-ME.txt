@@ -1,0 +1,83 @@
+CORRIDA AO PLANALTO — VERSÃO 2.3
+Solo e multiplayer • personagens, zoom e armadilhas
+
+ABRIR NO WINDOWS
+1. Extraia o ZIP inteiro em uma pasta nova.
+2. Abra JOGAR.bat.
+3. Confira "Corrida ao Planalto • 2.3 • Solo e Multiplayer" no título.
+É necessário Java 8 ou superior com suporte gráfico. Não abra a cópia antiga.
+Para editar ou recompilar, utilize um JDK e COMPILAR.bat.
+
+PERSONAGENS
+Menu → PERSONALIZAÇÃO. Os nove corredores ficam visíveis no carrossel.
+Escolha Lula, Bolsonaro, Augusto Cury, Renan Santos, Donald Trump,
+Dilma Rousseff, Flávio Bolsonaro, Vladimir Putin ou Xi Jinping.
+A bandeira junto ao nome identifica o país. Xandão é o narrador.
+Todos os nove corredores estão disponíveis no solo e no multiplayer.
+A corrida continua com quatro participantes; no solo, você enfrenta três bots.
+
+CÂMERA
+Zoom leve com toda a altura do labirinto visível. A câmera acompanha seu
+personagem apenas na horizontal; a interface e a classificação ficam fixas.
+As dimensões do mapa, a colisão e a velocidade do jogador não foram ampliadas.
+
+ARMADILHAS E CHECKPOINTS
+Buracos ficam ocultos no chão, com três riscos discretos como pista.
+Espinhos saem da parede de surpresa. Após atingir um corredor, ambos ficam
+visíveis por quatro segundos, continuam letais e depois voltam a se esconder.
+Outra ativação reinicia o período de revelação. Há desvios ao redor das armadilhas.
+Os checkpoints ficam antes dos trechos móveis, em colunas marcadas por urnas
+   e uma linha que fica verde. Se morrer após um desafio, você volta para
+   antes dele até alcançar o checkpoint do próximo trecho.
+
+LOJA
+Experimente uma roupa sem gastar. REVISAR COMPRA mostra preço e saldo.
+CONFIRMAR COMPRA compra uma vez. CANCELAR preserva seu saldo.
+Comprar desbloqueia a roupa; EQUIPAR ROUPA é uma ação posterior gratuita.
+Minhas roupas mostra suas roupas adquiridas. O provador corre ou para
+   e permite ver o personagem em quatro direções.
+Cada personagem tem roupas próprias: Original grátis; Camisa casual 80;
+Paletó de gala 120; Roupa de praia 180 moedas.
+Concluir uma pista paga por colocação: 1º 120; 2º 80; 3º 50; 4º 30 moedas.
+Abandonar sem chegar não paga; o mesmo resultado não paga duas vezes.
+Saldo, roupas e personagem ficam no perfil local do computador.
+Os perfis anteriores continuam compatíveis; moedas e compras são mantidas.
+
+MULTIPLAYER NA MESMA REDE
+Todos devem usar a versão 2.3.
+Um jogador escolhe MULTIPLAYER → CRIAR SALA. A sala mostra IP e porta.
+Os demais escolhem MULTIPLAYER, informam esse IP:porta e clicam em ENTRAR.
+Com dois ou três jogadores, o anfitrião escolhe a pista e inicia a corrida.
+Há três vagas humanas; o restante é preenchido por bots com personagens livres.
+O quarto corredor é um bot. Renan é preferido quando nenhum humano o escolheu.
+O servidor controla a simulação e transmite personagens e armadilhas aos clientes.
+
+Porta TCP padrão: 12345. No mesmo computador: 127.0.0.1:12345.
+Em outros computadores, use o IPv4 de quem criou a sala.
+Permita o Java na rede privada se o Windows solicitar durante a conexão.
+Entre redes diferentes é necessário um servidor alcançável pelos participantes.
+Após a primeira chegada há mais 45 segundos; o limite total é de 10 minutos.
+No multiplayer, as opções locais não pausam os demais jogadores.
+Se um participante sair, um bot assume. Fechar o anfitrião encerra a sala.
+
+INTELLIJ / MODELO DO PROFESSOR
+Abra o projeto e selecione um JDK. Execute src/abc/Game.java para o jogo.
+Para o servidor separado, execute src/abc/GameServer.java uma vez e depois
+   abra Game.java nos computadores dos jogadores e conecte pelo menu.
+Allow multiple instances permite abrir vários clientes no mesmo computador.
+Também existem 1-SERVIDOR.bat, 2-JOGADOR.bat e TESTAR-3-JOGADORES.bat.
+Para perfis separados: -Dplanalto.profile=caminho-do-perfil.properties.
+
+CONTROLES
+WASD / Setas: mover. Espaço: sabotar rival próximo.
+E na urna da terceira pista: antecipar a troca dos módulos.
+B: ligar/desligar falas. P/Esc: pausa solo ou opções no multiplayer.
+R: repetir pista no solo.
+
+VOZES E ARQUIVOS
+As falas são fictícias e aparecem como texto. As vozes ficam para depois.
+FALAS-E-VOZES.txt descreve o suporte a WAV opcionais.
+Código: src/abc. Testes: tests/abc. Imagens: resources/arcade.
+Prévias e animação: previas. Mudanças: NOVIDADES-2.2.txt.
+Validações realizadas e limitações: VALIDACAO-2.2.txt.
+As prévias foram renderizadas pelo código, sem gravação de partida humana.

@@ -1,0 +1,16 @@
+OK JVM map 1/15: three independent inputs, matching terminal SHA-256: ac5b3f5155788f4c34b6ecc3f6dd694a998a83b68b0822c66c67875e0dcbd3bb
+OK JVM map 2/15: three independent inputs, matching terminal SHA-256: f37258ba6bbf5f8e01e69196cceb4ff87368fc6383b8a9fa4bef06e2cfa7ad78
+OK JVM map 3/15: three independent inputs, matching terminal SHA-256: 9ff7fbcc08dbe2f310051835f9d31ee64b58d3b509100d5fa8c256dafe832e92
+OK JVM map 4/15: three independent inputs, matching terminal SHA-256: 968e8cebdc223454f347b19a84b74c07025298bf5c42f5504d26ac46265251bf
+OK JVM map 5/15: three independent inputs, matching terminal SHA-256: 202dd09f6f6780b674709a3c6f93a7a3b7f90f27ec83de7ea148d1ac6a61bcfc
+OK JVM map 6/15: three independent inputs, matching terminal SHA-256: ac4f8976239713e9f10fa9a020751e9a26a35b9547970eb9f7c948ffe865fb0d
+OK JVM map 7/15: three independent inputs, matching terminal SHA-256: 8ca07fadb9b4eb061f20316b8c8b5a337267d3d1d6ea299c0d127078c499d739
+OK JVM map 8/15: three independent inputs, matching terminal SHA-256: 444c161feef62c4dafd98218946ca0db8543e732e2af4e9575c560318eab8a0b
+OK JVM map 9/15: three independent inputs, matching terminal SHA-256: 25e55b66c575ca8b938312d0bf2ef5ad5114f348c32405b529ac4a3a8732ffd8
+OK JVM map 10/15: three independent inputs, matching terminal SHA-256: b6f62330b1341f2d0b73825f562826571b63c1c6dc8e052055f5798f8ead25ac
+OK JVM map 11/15: three independent inputs, matching terminal SHA-256: 59177e1f12e63cb6230e03b54fb22edf50d457f071b58a6f5634f0bcb6d322b8
+OK JVM map 12/15: three independent inputs, matching terminal SHA-256: a0944756ced6e2d6e8542db41f2fca47d3a058fd8f360e5bed8e9674ffedaa0e
+OK JVM map 13/15: three independent inputs, matching terminal SHA-256: 21ab0261384c14d54dc5cadd12992d0d5120536cc7454ff454b334766ecedc44
+OK JVM map 14/15: three independent inputs, matching terminal SHA-256: 77c48f6f6c06c7f547be56c14a4cf8e623ed858a47f96d3c82be7066cec8e263
+OK JVM map 15/15: three independent inputs, matching terminal SHA-256: 9fe2d360effb11f2a476a25eed70a6fb1518010c54ac7a01e886e57d716bdf59
+OK: 1 server JVM + 3 client JVMs, real loopback TCP, all 15 maps, equipped outfits, movement, identical final snapshots and repeated rounds.

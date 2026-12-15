@@ -1,0 +1,11 @@
+VALIDAÇÃO — VERSÃO 2.3
+Compilação concluída com bytecode Java 8.
+58 verificações de compra, cancelamento, saldo, inventário, equipamento e persistência.
+Carrossel: nove corredores escolhidos por áreas reais de clique, sem sobreposição com outros controles.
+Câmera: renderização idêntica de uma área remota da pista ao mover o corredor verticalmente nas três fases.
+Regras: 180089 verificações de geometria, rotas e regras aprovadas.
+Regressão: 6164 verificações de personagens e armadilhas aprovadas.
+Rede: três clientes TCP locais, seleção de personagens, sincronização e bot distinto aprovados.
+Fluxo Menu / Criar / Entrar / Sala / Corrida / prêmio / desconexão aprovado em rede local simulada.
+Prévias renderizadas pelo código atual em modo gráfico sem janela.
+Não houve teste manual em Windows nem teste em computadores separados.

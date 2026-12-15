@@ -1,0 +1,16 @@
+2.9 — 15/11/2026
+• Campo Minado na selva: capítulo 08 / Arcade 07.
+• Praça da Disputa: capítulo 14 / Arcade 15.
+• Todos os capítulos liberados para teste, sem mudar a ordem.
+• Labirinto 54 × 11 nas duas variantes; mesmo grafo da pista original ampliada,
+  em estado estático, sem encolher nem trocar os controles.
+• A arte aprovada da praça é usada no fundo do jogo. Piso, cercas, canteiros,
+  postes, bancos e vegetação usam peças preparadas para o mapa real.
+• Minas ocultas consumíveis e atalhos compartilhados; respawn imediato,
+  efeito rápido e proteção piscando com movimento.
+• Eliminação do último por tempo, com aviso e posição real por corredores.
+• Trilha instrumental original e alerta de corte. M para silenciar.
+• Bots conservam memória do percurso após explosões, observam trechos
+  próximos e continuam explorando. Não conhecem as bombas ocultas.
+• Personagens, figurinos e perfil da versão 2.8 preservados.
+• As três primeiras pistas mantêm o comportamento físico da versão 2.3.

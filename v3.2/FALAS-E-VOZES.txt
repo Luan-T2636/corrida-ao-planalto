@@ -1,0 +1,6 @@
+FALAS NA VERSÃO 2.5
+
+As legendas fictícias permanecem no jogo. B liga/desliga.
+Não foi incluído novo pacote de vozes nesta entrega.
+Se houver arquivos WAV opcionais compatíveis, Banter.java pode reproduzi-los.
+A ausência de áudio não impede o jogo nem os textos.

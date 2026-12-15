@@ -1,0 +1,38 @@
+ARTE E REFERÊNCIAS — 2.0
+
+Os rostos do atlas candidatos.png foram a referência de identidade para cabecas.png.
+As cabeças transparentes foram geradas com a ferramenta de imagem integrada.
+Corpos, roupas, articulações e ciclo de corrida são desenhados em Java2D (RunnerArt).
+A textura de cabeça é recortada em quatro células no carregamento; os movimentos
+   são calculados pela distância percorrida, direção, queda e bônus da simulação.
+
+Prompt usado para cabecas.png:
+Use case: identity-preserve. Asset type: clean transparent head atlas for an existing
+Java 2D caricature racing game. Edit the referenced character atlas into FOUR isolated
+HEADS ONLY, without bodies, neckties, shoulders, shadows, scenery or labels. Preserve
+the same recognizable caricature facial identities, hair, beards, glasses, line style
+and skin colors from the reference: Lula, Jair Bolsonaro, Augusto Cury, Renan Santos.
+Do not include Alexandre de Moraes. Composition: exact 2 by 2 equal square cell grid
+on a square image. Top left Lula; top right Bolsonaro; bottom left Augusto Cury;
+bottom right Renan Santos. Each isolated head is centered inside its own cell,
+face frontal with slight three-quarter character, complete hair and ears, clean
+contour ending at the chin, similar head height, at least 12 percent transparent
+margin on every edge of each cell. All space outside the heads must be genuinely
+transparent with no grey haze, rectangular backdrop, gradient, glow or cast shadow.
+These heads will be attached to independently animated bodies in code. Keep facial
+features clear at small sprite size. Do not add text or grid lines.
+
+Referência de organização da Personalização: Bomb It 7, observado no navegador.
+Personagens no alto, prévia grande, itens e preços à direita e saldo visível.
+https://html5.gamedistribution.com/db1820b13aaf424f89230c60b221e711/
+A arte e os desenhos usados nesta entrega são os do projeto Corrida ao Planalto.
+
+ATUALIZAÇÃO 2.2
+Novo atlas transparente resources/arcade/cabecas-mundo.png, gerado com a
+ferramenta integrada e usado no jogo. Grade 3 por 2, em ordem de leitura:
+Trump, Dilma Rousseff, Flávio Bolsonaro, Putin, Xi Jinping, Xandão.
+Os retratos antigos e seus identificadores foram preservados.
+Bandeiras, corpos e roupas são desenhados em Java2D.
+
+Prompt usado no novo atlas:
+Use case: stylized-concept. Asset type: one transparent game character head sprite atlas for a Brazilian satirical maze-racing game. Create exactly SIX SEPARATE isolated caricature HEADS, frontal looking slightly toward viewer, in a perfectly regular 3 columns by 2 rows grid. EACH CELL holds exactly one complete head, no shoulders or torso, clear empty transparent margins between heads, no head crosses a cell. Reading order left-to-right: TOP LEFT Donald Trump (recognizable blond swept comb-over, older pale orange-toned face, puckered confident smile); TOP CENTER Dilma Rousseff (recognizable older Brazilian woman with short voluminous auburn-brown cropped hair, expressive eyebrows, determined smile); TOP RIGHT Flávio Bolsonaro (recognizable middle-aged Brazilian man with short dark brown hair, clean-shaven, resemblance to Flávio Bolsonaro distinct from Jair); BOTTOM LEFT Vladimir Putin (recognizable older Russian man, receding short light brown/gray hair, clean-shaven, narrow face); BOTTOM CENTER Xi Jinping (recognizable Chinese man, neat dark hair brushed to the side, broad round face, gentle closed-mouth smile); BOTTOM RIGHT Alexandre de Moraes (recognizable Brazilian judge, bald smooth head, dark thick eyebrows, clean-shaven, determined expression). Style: crisp hand-painted polished 2D editorial caricature, oversized expressive features, bold continuous dark outlines, warm cel shading, high detail and clean edges that read at small game sprite sizes. Neutral playful satire. Match the visual fidelity of premium mobile-game caricature heads. All six heads at the SAME apparent scale and perspective. Background genuinely TRANSPARENT. No lettering, labels, flags, text, numbers, borders, logos or watermarks. Composition wide landscape 3:2, exact six equal grid cells, full uncropped ears, hair and chins.

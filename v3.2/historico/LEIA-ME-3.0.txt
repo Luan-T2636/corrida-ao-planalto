@@ -1,0 +1,80 @@
+CORRIDA AO PLANALTO — VERSÃO 3.0
+Casa Branca: acesso vigiado • edição de teste para computador
+Windows • Java 8 ou superior
+
+PARA ABRIR
+1. Extraia TODO o ZIP numa pasta nova.
+2. Abra JOGAR-VERSAO-3.0.bat ou JOGAR.bat.
+3. Confira 3.0 no título da janela.
+O JAR já vem compilado. Não é necessário abrir o IntelliJ ou iniciar servidor
+para jogar solo.
+
+ONDE ESTÁ A NOVA FASE
+JOGAR SOLO → capítulo 10 — Casa Branca — Acesso vigiado.
+No Arcade Livre, é a pista 09.
+TODOS os 15 capítulos continuam liberados para teste. A ordem da campanha
+foi mantida. Campo Minado segue no capítulo 08; Praça da Disputa no 14.
+
+COMO FUNCIONA
+Atravesse o labirinto e alcance a linha vertical junto à entrada da Casa Branca.
+Há um humano e três bots disputando a corrida, além de três seguranças que
+patrulham o cenário. Os seguranças são obstáculos ativos, fora da classificação.
+
+O agente que vê um corredor inicia uma perseguição de dois segundos, usando
+a mesma velocidade normal do alvo. Durante esse ciclo, acompanha o corredor
+mesmo atrás de paredes, sempre andando pelos caminhos válidos.
+Ao fim dos dois segundos, o sensor invisível verifica se o alvo permanece num
+raio de cinco unidades. Dentro: renova por mais dois segundos. Fora: retoma
+a patrulha. Dobrar uma esquina não cancela a perseguição.
+Outros agentes podem avistar o mesmo corredor e entrar na perseguição.
+Quando o mapa oferece outra conexão, os perseguidores tentam rotas diferentes.
+
+Se o segurança encostar em você, aparece um efeito curto e você retorna
+imediatamente à largada. A partida e os outros corredores continuam andando.
+Esta fase NÃO possui checkpoints. Há três buracos visíveis; cair também
+devolve à largada. O retorno dá um segundo de proteção piscando, com movimento.
+
+CÂMERAS
+As câmeras mostram o campo de visão no chão e giram lentamente. Paredes
+bloqueiam a detecção inicial. Uma exposição contínua de 0,25 s dispara o alerta
+e chama um agente próximo para investigar. A câmera não captura sozinha.
+Visão dos agentes: 5 unidades; câmeras: 6; chamado da câmera: até 8.
+Uma célula equivale a uma unidade/metro de jogo para esses parâmetros.
+
+CENÁRIO
+Jardins, bancos, postes, fontes, árvores e câmeras foram integrados às paredes
+e aos espaços do labirinto real. A arte aprovada aparece ao fundo; os agentes,
+as visões, os alertas, as capturas e os personagens são desenhados pelo jogo.
+O mapa mantém 54 × 11 células, rolagem lateral e a geometria da pista inicial
+ampliada em estado estático. As três pistas iniciais mantêm seus mecanismos.
+
+CONTROLES
+WASD ou setas: mover. Espaço: sabotagem de rival próximo.
+E: interação nas fases que possuem placas/alavancas.
+P ou Esc: pausa. R: reiniciar corrida solo. B: ligar/desligar falas.
+M: ligar/desligar música.
+
+PERSONAGENS E PERFIL
+Roupas equipadas, compras, moedas e progresso são preservados.
+Alexandre continua apresentador. O perfil permanece em:
+%USERPROFILE%\.corrida-ao-planalto\perfil.properties
+Não apague essa pasta para manter seus dados.
+
+MULTIPLAYER
+Todos devem usar 3.0. Até três humanos e um bot na mesma rede.
+MULTIPLAYER → CRIAR SALA; convidados usam o IP:porta do anfitrião.
+Agentes, câmeras, alvos e capturas são sincronizados pelo servidor.
+TESTAR-3-JOGADORES.bat abre três janelas no mesmo computador.
+
+PRÉVIA E TESTES
+previas contém imagens e vídeo/GIF renderizados pelo próprio jogo.
+A prévia usa trechos de demonstração preparados automaticamente; não é uma
+captura de alguém jogando manualmente uma corrida inteira.
+RELATORIO-3.0.md explica os testes e os parâmetros. É uma fase avançada:
+o ritmo e a dificuldade ainda precisam da avaliação no seu computador.
+Não houve teste manual em Windows nem audição por alto-falantes neste ambiente.
+
+CÓDIGO
+src/abc: fontes. tests/abc: testes. resources: imagens e sons.
+COMPILAR.bat e VERIFICAR.bat exigem JDK 8 ou superior.
+Esta entrega é para computador; não é um APK de Android.

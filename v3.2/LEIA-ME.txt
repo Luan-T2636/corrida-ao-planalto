@@ -1,0 +1,35 @@
+CORRIDA AO PLANALTO 3.1 — EDICAO DE TESTE PARA APRESENTACAO
+Computador Windows, Java 8 ou superior. Extraia TODO o ZIP antes de abrir.
+
+SOLO E LOJA
+Abra JOGAR-TESTE-3.1.bat. No menu: LOJA E PERSONAGENS.
+O modo teste libera os figurinos, sem cobrar moedas, num perfil separado.
+Escolha personagem e roupa, clique EQUIPAR e EXPERIMENTAR.
+Os labirintos, os 15 capitulos e o Arcade da versao anterior foram preservados.
+A loja usa as imagens aprovadas. Alexandre continua apresentador; os outros
+nove personagens continuam corredores. Nem toda roupa/direcao tem video novo:
+nesses casos a animacao anterior continua funcionando.
+
+MULTIPLAYER EM COMPUTADORES DIFERENTES
+1. Copie e extraia esta MESMA versao em todos os computadores.
+2. Use a mesma rede local. Em UM computador abra 1-SERVIDOR.bat.
+3. Mantenha a janela aberta. Ela mostra os enderecos IPv4 e a porta 12345.
+4. Em cada computador jogador abra 2-JOGADOR.bat e informe IP:12345
+   do servidor. No proprio PC servidor, use 127.0.0.1:12345.
+5. Conecte dois ou tres jogadores. O anfitriao escolhe a pista e inicia.
+6. Maximo de tres pessoas; vagas vazias e o quarto corredor usam bots.
+Se iniciou 1-SERVIDOR.bat, NAO use CRIAR SALA junto dele: entre na sala.
+Outra opcao e criar sala no menu, sem abrir servidor dedicado.
+Se o Windows pedir, permita Java na rede privada/local usada no teste.
+Se nao conectar: confira IPv4, rede, porta e MULTIPLAYER-LAN.md.
+Esta versao nao conecta com protocolo de versoes antigas.
+
+PARA APRESENTAR OS CODIGOS NO INTELLIJ
+Os fontes estao em src/abc. Game.java inicia o cliente grafico.
+GameServer.java inicia o servidor dedicado. Net.java trata sockets TCP,
+comandos e distribuicao de estados; Race.java executa a simulacao.
+O servidor decide posicoes, colisao, armadilhas e resultado.
+COMPILAR.bat reconstroi o JAR se houver JDK instalado.
+TESTAR-REDE.bat executa verificacoes de rede quando houver JDK.
+VERIFICAR.bat executa verificacoes de regras e telas.
+Veja RELATORIO-3.1.md para cobertura e limitacoes desta entrega.

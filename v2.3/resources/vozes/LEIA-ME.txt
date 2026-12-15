@@ -1,0 +1,4 @@
+Pacote de voz opcional. Nenhum áudio é incluído nesta versão.
+Consulte FALAS-E-VOZES.txt na raiz do projeto.
+Falas inventadas para uma sátira. Nomes de arquivos: personagem-evento-indice.wav.
+O jogo exibe legendas se o arquivo faltar ou o dispositivo de áudio não abrir.

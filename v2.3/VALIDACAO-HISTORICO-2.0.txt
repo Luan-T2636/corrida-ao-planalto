@@ -1,0 +1,42 @@
+CORRIDA AO PLANALTO 2.0 — VALIDAÇÃO
+
+ARQUIVO EXECUTÁVEL
+Compilação source/target Java 8 pelo compilador OpenJDK 21 (classes versão 52).
+Execução dos testes em Java 21. Não foi executado em uma instalação real de Java 8.
+O JAR é usado primeiro no classpath dos testes finais de interface e rede.
+
+REGRAS PRESERVADAS
+186.234 verificações de geometria, rotas, espinhos, esteiras, checkpoints,
+   módulos e movimento durante a mudança passaram.
+Os três bots concluíram 60 mapas: 20 sementes em cada uma das três pistas.
+Os 60 registros de tempos de chegada coincidiram com o log da versão 1.4.
+A generalização de controles para multiplayer mantém o modo solo original.
+
+MENU, ANIMAÇÃO E PROGRESSO
+23 verificações: navegação entre telas; escolha salva; prévia sem compra;
+   bloqueio por saldo insuficiente; compra com desconto; equipar sem nova cobrança;
+   recarregar o perfil; prêmio único por partida; erro de salvamento sem crédito falso;
+   passos durante deslocamento; parada e bloqueio por parede sem correr no lugar.
+Verificadas também as falas, opção B e independência entre fala e RNG da corrida.
+
+REDE TCP
+Servidor e três clientes reais via sockets locais, nas três pistas.
+Comparação repetida de snapshots completos recebidos no mesmo instante simulado.
+Personagens e roupas compartilhados, comandos de cliente remoto, partidas com duas
+   pessoas e preenchimento por bot, desconexão e rejeição de entrada em prova iniciada.
+Fluxo de interface: Menu → Criar/Entrar → Sala → Corrida → resultado → moedas salvas.
+O cliente remoto recebeu prêmio ao chegar; snapshots repetidos não duplicaram saldo.
+O fechamento do anfitrião foi tratado ao retornar da tela de resultado.
+
+PRÉVIAS
+Menu, loja, escolha de pista, conexão, sala multiplayer e três fases foram
+   renderizados pelo painel real do jogo. O GIF usa o mesmo RunnerArt da corrida.
+São renderizações e sessões automatizadas, não uma gravação de teste humano.
+
+LIMITES
+Este ambiente tem Java com suporte apenas à renderização sem janela.
+Não foi possível fazer teste interativo com teclado e mouse na janela do Windows.
+O teste entre computadores físicos e a avaliação humana da diversão ficam pendentes.
+A rede foi validada por sockets reais no mesmo computador, sem simulação de latência.
+O progresso é local, por arquivo de perfil; não há conta ou carteira central no servidor.
+Vozes e dublagem continuam pendentes; nenhum áudio de voz foi produzido nesta atualização.

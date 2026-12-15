@@ -1,0 +1,10 @@
+VERSÃO 2.8 — CORRIDA E MOVIMENTO
+- Loja removida do aplicativo; perfil, roupas equipadas e compras antigas preservados.
+- Nove corredores e Alexandre como apresentador de toga preta.
+- Figurinos da 2.7 articulados: braços, pernas, direção e cabeça.
+- Mesma física e três labirintos originais da 2.3; enquadramento da 2.3.
+- Materiais e mobiliário nas paredes internas acompanham as partes móveis.
+- Superfícies estáticas reaproveitadas para reduzir o custo de desenho.
+- História com 15 capítulos, Arcade e multiplayer na mesma rede mantidos.
+- Lançador JOGAR-VERSAO-2.8.bat e JAR Java 8 atualizados.
+Veja LEIA-ME.txt e VALIDACAO-2.8.txt.

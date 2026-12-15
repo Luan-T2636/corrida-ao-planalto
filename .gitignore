@@ -1,0 +1,7 @@
+# Saídas de compilação e arquivos locais de IDE
+**/build/
+**/build-tests/
+**/.idea/
+**/*.iml
+*.class
+

@@ -1,0 +1,45 @@
+CORRIDA AO PLANALTO — VERSÃO 2.2
+
+PERSONAGENS
+Nove opções no solo e no multiplayer: Lula, Bolsonaro, Augusto Cury,
+Renan Santos, Donald Trump, Dilma Rousseff, Flávio Bolsonaro, Vladimir Putin
+e Xi Jinping. Xandão continua como narrador das mudanças do percurso.
+O novo botão ESCOLHER PERSONAGEM / 9 fica no alto da Personalização.
+As bandeiras aparecem junto aos nomes na seleção, loja, sala e classificação.
+Foram adicionados retratos transparentes de alta resolução para os novos
+personagens e para o narrador. As roupas usam a mesma animação dos demais.
+
+ZOOM
+A pista passou de 36 para 54 pixels por célula: aproximação visual de 50%.
+A câmera acompanha o jogador na horizontal e na vertical, inclusive durante
+a rotação. O tamanho das colisões e a velocidade do jogador foram mantidos.
+
+ARMADILHAS
+Buracos escondidos no chão têm uma pista discreta de três riscos.
+Espinhos surgem de uma parede real, sem aviso prévio no piso.
+Ao atingir alguém, a armadilha fica visível por quatro segundos.
+Ela continua letal enquanto está visível e volta a se esconder depois.
+Uma nova ativação reinicia os quatro segundos de revelação.
+As três pistas têm de 8 a 12 armadilhas, espaçadas, com caminhos de desvio.
+Os bots aprendem com as próprias quedas e enxergam armadilhas reveladas.
+
+CHECKPOINTS
+Os retornos ficam em chão fixo antes de cada trecho móvel.
+Foi removido o salvamento imediato na saída dos desafios: morrer nas
+armadilhas posteriores exige refazer o trecho até alcançar o próximo marco.
+Uma linha discreta marca a coluna do checkpoint e fica verde após ativada.
+As armadilhas ficam afastadas das colunas de retorno.
+
+LOJA E REDE
+Saldo, compras, roupas equipadas e identificadores antigos foram preservados.
+Renan também pode ser escolhido pelo jogador; se já estiver na corrida,
+o quarto bot recebe outro personagem livre para evitar duplicação.
+Todos devem usar a versão 2.2 no multiplayer. Versões antigas recebem aviso.
+
+VOZES
+Adição de áudio adiada, conforme solicitado. Permanecem as falas fictícias
+em texto e o suporte a arquivos WAV opcionais.
+
+ABRIR
+Extraia o ZIP inteiro em uma pasta nova e execute JOGAR.bat.
+Confira a indicação 2.2 na janela. Requer Java 8 ou superior com interface gráfica.

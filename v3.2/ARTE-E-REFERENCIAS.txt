@@ -1,0 +1,3 @@
+As fotografias de referência das três coleções escolhidas são mantidas como texturas dos personagens. As 56 figuras são recortadas dessas referências em tempo de execução. O rig de animação separa cabeça, braços, tronco e pernas e aplica transformações 2D. A arte frontal permanece a referência; as costas e laterais são adaptações para movimento.
+Os objetos dos ambientes usam o atlas props-2.7.png da atualização anterior. As paredes internas acrescentam mobiliário e materiais desenhados pelo próprio jogo. Esses elementos seguem a posição física da parede, incluindo as partes móveis.
+A referência de loja é necessária como fonte das texturas aprovadas. Esta versão não tem página, botões nem fluxo de loja.

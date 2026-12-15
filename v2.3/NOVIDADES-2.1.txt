@@ -1,0 +1,26 @@
+CORRIDA AO PLANALTO — VERSÃO 2.1
+
+ANIMAÇÃO APLICADA
+Pernas mais curtas, passada compacta, contorno contínuo e pés arredondados.
+Braços alternam em oposição às pernas; menor balanço do corpo e da cabeça.
+Mesma arte na corrida, nos menus e no provador. O ciclo na corrida acompanha
+a distância efetiva fornecida pela simulação e interrompe quando ela cessa.
+
+LOJA APLICADA
+Provador com correr/parar e quatro direções. Catálogo e inventário separados.
+Preço, saldo atual e saldo após comprar ficam visíveis. Revisar não cobra.
+A confirmação muda de posição para impedir que um clique duplo em Revisar
+seja interpretado como confirmação. Cancelar mantém moedas e propriedade.
+Comprar desbloqueia a roupa; Equipar é uma ação posterior gratuita.
+Um breve destaque visual sinaliza a aquisição. Falha ao salvar não debita.
+Perfis existentes são compatíveis: moedas e roupas anteriores são mantidas.
+
+PISTAS E REGRAS
+Race.java, Track.java e Net.java preservados byte a byte da versão 2.0.
+Nenhuma mudança em geração de labirinto, corredores, velocidade, bots,
+checkpoints, armadilhas, poderes, prêmios ou protocolo multiplayer.
+A alteração de silhueta é apenas visual; colisões continuam as mesmas.
+
+COMO ABRIR
+Extraia todo o ZIP em uma pasta nova e abra JOGAR.bat no Windows com Java 8+.
+O título deve mostrar 2.1. Não execute o JAR da pasta da versão antiga.

@@ -1,0 +1,90 @@
+VALIDAÇÃO 2.9 — testes executados em Java, sem janela, no JAR compilado.
+Consulte RELATORIO-2.9.md para escopo e limites.
+
+
+acceptance29.log
+OK: 79781 verificações de regras, geometria, estado compartilhado, seleção livre e repetição.
+
+
+bots-novos.log
+Campo Minado mapa 1: 464.79 s; chegadas 3; minas 93; cortes 0
+Campo Minado mapa 2: 192.39 s; chegadas 3; minas 31; cortes 0
+Campo Minado mapa 3: 285.73 s; chegadas 3; minas 59; cortes 0
+Campo Minado mapa 4: 128.93 s; chegadas 3; minas 23; cortes 0
+Praça da Disputa mapa 1: 52.23 s; chegadas 1; minas 0; cortes 1
+Praça da Disputa mapa 2: 62.31 s; chegadas 1; minas 0; cortes 2
+Praça da Disputa mapa 3: 85.80 s; chegadas 1; minas 0; cortes 2
+Praça da Disputa mapa 4: 58.77 s; chegadas 1; minas 0; cortes 2
+OK: 8 mapas novos; 16 conclusões por bots competitivos, sem visão das bombas ocultas.
+
+
+bots-others.log
+Pista 04 mapa 1: bots 56.4 / 48.4 / 50.9 s
+Pista 04 mapa 2: bots 47.1 / 52.4 / 50.6 s
+Pista 04 mapa 3: bots 45.7 / 48.4 / 60.3 s
+Pista 05 mapa 1: bots 48.1 / 37.2 / 29.2 s
+Pista 05 mapa 2: bots 46.8 / 33.0 / 29.2 s
+Pista 05 mapa 3: bots 33.0 / 33.0 / 29.2 s
+Pista 06 mapa 1: bots 21.1 / 23.1 / 25.0 s
+Pista 06 mapa 2: bots 21.1 / 23.1 / 25.0 s
+Pista 06 mapa 3: bots 21.1 / 23.1 / 25.0 s
+Pista 08 mapa 1: bots 20.2 / 24.8 / 23.4 s
+Pista 08 mapa 2: bots 20.2 / 24.8 / 23.4 s
+Pista 08 mapa 3: bots 20.2 / 24.8 / 23.4 s
+Pista 09 mapa 1: bots 28.6 / 21.5 / 29.6 s
+Pista 09 mapa 2: bots 26.1 / 21.5 / 29.3 s
+Pista 09 mapa 3: bots 53.0 / 21.5 / 29.3 s
+Pista 10 mapa 1: bots 55.0 / 35.3 / 53.2 s
+Pista 10 mapa 2: bots 38.8 / 62.2 / 64.7 s
+Pista 10 mapa 3: bots 38.8 / 61.1 / 59.9 s
+Pista 11 mapa 1: bots 72.1 / 75.6 / 76.8 s
+Pista 11 mapa 2: bots 72.1 / 75.6 / 76.8 s
+Pista 11 mapa 3: bots 72.1 / 75.6 / 76.8 s
+Pista 12 mapa 1: bots 39.5 / 21.5 / 32.8 s
+Pista 12 mapa 2: bots 20.7 / 21.5 / 28.1 s
+Pista 12 mapa 3: bots 20.7 / 21.5 / 28.1 s
+Pista 13 mapa 1: bots 56.4 / 48.4 / 50.9 s
+Pista 13 mapa 2: bots 58.3 / 52.4 / 49.2 s
+Pista 13 mapa 3: bots 45.7 / 48.4 / 60.3 s
+Pista 14 mapa 1: bots 44.4 / 41.6 / 53.1 s
+Pista 14 mapa 2: bots 44.8 / 36.5 / 64.8 s
+Pista 14 mapa 3: bots 47.5 / 41.6 / 67.8 s
+OK: 30 mapas; três bots concluíram cada fase. CPU: 4.222116173s
+
+
+network.log
+OK: 4629 verificações TCP com servidor e três clientes reais, 15 pistas e saída de jogador.
+
+
+network-variants.log
+OK: bombas consumidas, retorno ao checkpoint e eliminação compartilhados por servidor e três clientes TCP.
+
+
+theme.log
+OK: 923 verificações da ambientação, 45 vistas reais das 15 fases e migração do apresentador.
+
+
+captions.log
+OK: 201 combinações de legenda e tamanho cabem no painel.
+
+
+bench.log
+1 median=6ms p95=7ms
+2 median=11ms p95=13ms
+3 median=5ms p95=6ms
+4 median=5ms p95=5ms
+5 median=5ms p95=5ms
+6 median=5ms p95=5ms
+7 median=10ms p95=11ms
+8 median=4ms p95=7ms
+9 median=4ms p95=5ms
+10 median=4ms p95=5ms
+11 median=5ms p95=5ms
+12 median=4ms p95=5ms
+13 median=5ms p95=5ms
+14 median=4ms p95=5ms
+15 median=8ms p95=8ms
+
+
+replay-comparacao.txt
+PASS: 60/60 replays idênticos à versão 2.3. Mesmos comandos, posições, animações, quedas, checkpoints e distância percorrida.

@@ -1,0 +1,15 @@
+Corrida ao Planalto | protocolo PLANALTO-3.1 | TCP 58919
+Servidor dedicado: não ocupa vaga. Conecte 2 ou 3 jogadores; as outras vagas são bots.
+Neste computador: 127.0.0.1:58919
+Nenhum IPv4 LAN ativo. Conecte a rede e consulte ipconfig no Windows.
+Nos outros PCs, use um dos IPv4 LAN acima, nunca 127.0.0.1.
+Mesma rede Wi-Fi/cabo; permita Java/TCP 58919 no firewall da rede privada.
+Abra 2-JOGADOR.bat e informe IP:porta. O primeiro jogador escolhe a pista e inicia.
+Se ele sair, o jogador conectado de menor vaga assume. Ctrl+C encerra o servidor.
+
+OCCUPIED PORT (exit 1):
+Não foi possível abrir a porta TCP 58919: Address already in use
+Feche outro servidor nesta porta ou escolha outra porta.
+
+INVALID PORT (exit 1):
+Uso: abc.GameServer [porta TCP de 1 a 65535]. Padrão: 12345

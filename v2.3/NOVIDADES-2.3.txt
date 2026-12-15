@@ -1,0 +1,15 @@
+CORRIDA AO PLANALTO — 2.3 / PROVADOR B
+
+- Loja no tema B aprovado: carrossel aberto, provador à esquerda, roupas ao centro e compra à direita.
+- Nove corredores visíveis e selecionáveis na própria tela, com bandeiras junto aos nomes.
+- Cinco retratos extraídos da imagem aprovada, sem redesenho. Quatro rostos antigos preservados.
+- Alexandre restaurado da primeira arte; continua sendo narrador.
+- Zoom leve: altura inteira da pista sempre visível e câmera somente horizontal.
+- Moedas, compras, confirmação, cancelamento e roupas equipadas mantêm o formato do perfil.
+- Quatro opções de roupa existentes por corredor. A imagem de referência ilustra o tema;
+  o catálogo funcional mantém os quatro itens e preços do jogo.
+- Checkpoints e as três fases foram preservados.
+
+COMO ABRIR: extraia tudo em uma pasta nova e execute JOGAR.bat.
+Para editar no IntelliJ, abra esta pasta, selecione um JDK 8 ou superior e execute abc.Game.
+As prévias incluídas foram renderizadas pelo código desta versão, sem simular compras reais.

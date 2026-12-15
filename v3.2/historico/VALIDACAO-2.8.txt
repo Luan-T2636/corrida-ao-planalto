@@ -1,0 +1,72 @@
+Resultados da verificação do JAR da versão 2.8
+
+Acceptance28.log
+Renderização real headless: mediana 5 ms; p95 11 ms. Não mede a tela do Windows.
+OK: 775 verificações de menus, preservação de perfil, 56 roupas articuladas em 4 direções e cenários internos.
+
+CaptionCheck.log
+OK: 201 combinações de legenda e tamanho cabem no painel.
+
+MenuNetworkCheck.log
+OK: fluxo real Menu → Criar/Entrar → Sala → Corrida → prêmio salvo → desconexão.
+
+NetworkCheck.log
+OK: 4519 verificações TCP com servidor e três clientes reais, 15 pistas e saída de jogador.
+
+NetworkRosterCheck.log
+OK: Xi, Trump e Renan em três clientes TCP; bot distinto; revelação e ocultação sincronizadas; versão antiga rejeitada.
+
+RulesCheck.log
+OK: 180089 verificações de geometria, rotas e regras.
+
+StageBotsCheck.log
+Pista 04 mapa 1: bots 56.4 / 48.4 / 50.9 s
+Pista 04 mapa 2: bots 47.1 / 52.4 / 50.6 s
+Pista 04 mapa 3: bots 45.7 / 48.4 / 60.3 s
+Pista 05 mapa 1: bots 48.1 / 37.2 / 29.2 s
+Pista 05 mapa 2: bots 46.8 / 33.0 / 29.2 s
+Pista 05 mapa 3: bots 33.0 / 33.0 / 29.2 s
+Pista 06 mapa 1: bots 21.1 / 23.1 / 25.0 s
+Pista 06 mapa 2: bots 21.1 / 23.1 / 25.0 s
+Pista 06 mapa 3: bots 21.1 / 23.1 / 25.0 s
+Pista 07 mapa 1: bots 20.2 / 21.5 / 26.0 s
+Pista 07 mapa 2: bots 20.2 / 21.5 / 36.6 s
+Pista 07 mapa 3: bots 20.2 / 21.5 / 36.6 s
+Pista 08 mapa 1: bots 20.2 / 24.8 / 23.4 s
+Pista 08 mapa 2: bots 20.2 / 24.8 / 23.4 s
+Pista 08 mapa 3: bots 20.2 / 24.8 / 23.4 s
+Pista 09 mapa 1: bots 28.6 / 21.5 / 29.6 s
+Pista 09 mapa 2: bots 26.1 / 21.5 / 29.3 s
+Pista 09 mapa 3: bots 53.0 / 21.5 / 29.3 s
+Pista 10 mapa 1: bots 55.0 / 35.3 / 53.2 s
+Pista 10 mapa 2: bots 38.8 / 62.2 / 64.7 s
+Pista 10 mapa 3: bots 38.8 / 61.1 / 59.9 s
+Pista 11 mapa 1: bots 72.1 / 75.6 / 76.8 s
+Pista 11 mapa 2: bots 72.1 / 75.6 / 76.8 s
+Pista 11 mapa 3: bots 72.1 / 75.6 / 76.8 s
+Pista 12 mapa 1: bots 39.5 / 21.5 / 32.8 s
+Pista 12 mapa 2: bots 20.7 / 21.5 / 28.1 s
+Pista 12 mapa 3: bots 20.7 / 21.5 / 28.1 s
+Pista 13 mapa 1: bots 56.4 / 48.4 / 50.9 s
+Pista 13 mapa 2: bots 58.3 / 52.4 / 49.2 s
+Pista 13 mapa 3: bots 45.7 / 48.4 / 60.3 s
+Pista 14 mapa 1: bots 44.4 / 41.6 / 53.1 s
+Pista 14 mapa 2: bots 44.8 / 36.5 / 64.8 s
+Pista 14 mapa 3: bots 47.5 / 41.6 / 67.8 s
+Pista 15 mapa 1: bots 21.4 / 21.9 / 24.6 s
+Pista 15 mapa 2: bots 21.4 / 21.9 / 24.6 s
+Pista 15 mapa 3: bots 21.4 / 21.9 / 24.6 s
+OK: 36 mapas; três bots concluíram cada fase. CPU: 6.015515966s
+
+StageCheck.log
+OK: 861 verificações das dez fases, controles, desvio, sensores e mecanismos.
+
+StoryCheck.log
+OK: 94 verificações de história, elenco, progresso, cenas, finais e novos efeitos.
+
+ThemeAudit.log
+OK: 1095 verificações da ambientação, 45 vistas reais das 15 fases e migração do apresentador.
+
+Comparação original 2.3: 12 geometrias e 60 replays idênticos.
+Benchmark local, simulação e desenho, medianas: 4 a 11 ms; p95: 4 a 12 ms.
+Headless: não representa teste manual em Windows, Android ou diversão.

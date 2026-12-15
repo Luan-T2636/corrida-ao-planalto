@@ -1,0 +1,92 @@
+ROTEIRO DE SÁTIRA — CORRIDA AO PLANALTO 2.2
+Todas as falas abaixo foram inventadas para o jogo. Não são citações reais.
+
+ESTADO: falas em texto implementadas; vozes ainda não produzidas.
+
+GUIA DE INTERPRETAÇÃO
+Lula: tom caloroso e provocador; ritmo de discurso curto.
+Bolsonaro: tom seco, direto, reação surpresa.
+Augusto Cury: tom reflexivo e pausado, com contraste cômico à pressa da corrida.
+Renan Santos: ironia e confiança exagerada num plano que acaba dando errado.
+Xandão: tom solene e teatral, como uma decisão sobre os corredores.
+Estas são direções de atuação, não áudios prontos nem garantia de voz idêntica.
+
+PARA ADICIONAR ÁUDIO
+Use arquivos WAV PCM em resources/vozes e recompile o JAR.
+Cada nome abaixo corresponde à fala exata. Na ausência de WAV, fica a legenda.
+B liga/desliga as falas. Pausar interrompe áudio opcional em execução.
+O sistema não usa rede, microfone ou serviços externos de voz.
+
+Lula — behind
+0-behind-0.wav  |  Companheiro, esse atalho não estava no combinado!
+0-behind-1.wav  |  Ah, tá roubando... minha posição!
+0-behind-2.wav  |  Espera aí: ainda tem muita corrida pela frente!
+
+Bolsonaro — behind
+1-behind-0.wav  |  Isso aí é corrida ou pegadinha, pô?
+1-behind-1.wav  |  Ah, tá roubando... minha posição!
+1-behind-2.wav  |  Passou de mim? Eu volto na próxima curva!
+
+Augusto Cury — behind
+2-behind-0.wav  |  Calma. Preciso administrar a ansiedade... e achar a saída.
+2-behind-1.wav  |  Minha mente está no pódio. Meu corpo ficou lá atrás.
+2-behind-2.wav  |  Vou ressignificar essa ultrapassagem. Depois eu alcanço.
+
+Renan Santos — behind
+3-behind-0.wav  |  Eu tinha um plano. A parede discordou.
+3-behind-1.wav  |  Anota aí: esse atalho entrou no meu próximo plano.
+3-behind-2.wav  |  Estou atrás por estratégia. Só falta descobrir qual.
+
+Lula — fall
+0-fall-0.wav  |  Esse piso me pegou de surpresa, companheiro!
+0-fall-1.wav  |  Vou voltar ao checkpoint e reorganizar a campanha.
+
+Bolsonaro — fall
+1-fall-0.wav  |  Pô! Agora até o chão resolveu me derrubar?
+1-fall-1.wav  |  Eu vi essa armadilha. Vi tarde, mas vi!
+
+Augusto Cury — fall
+2-fall-0.wav  |  Respira. O checkpoint também é uma oportunidade.
+2-fall-1.wav  |  Não perdi o caminho. Ganhei uma pausa para refletir.
+
+Renan Santos — fall
+3-fall-0.wav  |  O plano B era não cair. Vamos ao plano C.
+3-fall-1.wav  |  Voltei ao começo desse trecho. É uma revisão estratégica.
+
+Xandão — motion0
+4-motion0-0.wav  |  Determino a virada do percurso!
+4-motion0-1.wav  |  Fica suspenso o caminho reto!
+4-motion0-2.wav  |  Atenção: novo entendimento dos corredores!
+
+Xandão — motion1
+4-motion1-0.wav  |  O cenário segue em movimento. Não cabe ficar parado!
+4-motion1-1.wav  |  A esteira não espera o fim do discurso!
+
+Xandão — motion2
+4-motion2-0.wav  |  Recurso recebido. Módulos reposicionados!
+4-motion2-1.wav  |  Defiro a troca. O atalho fica por sua conta!
+4-motion2-2.wav  |  Nova decisão: invertam os setores!
+
+Xandão — largada
+4-start-0.wav  |  Está aberta a corrida ao Planalto. Discurso não vale atalho!
+
+Lula — chegada
+0-finish-0.wav  |  Cheguei! A campanha agora é pelo próximo labirinto!
+0-finish-1.wav  |  Cheguei. Vou pedir a recontagem... das curvas!
+
+Bolsonaro — chegada
+1-finish-0.wav  |  Cheguei! A campanha agora é pelo próximo labirinto!
+1-finish-1.wav  |  Cheguei. Vou pedir a recontagem... das curvas!
+
+Augusto Cury — chegada
+2-finish-0.wav  |  Cheguei! A campanha agora é pelo próximo labirinto!
+2-finish-1.wav  |  Cheguei. Vou pedir a recontagem... das curvas!
+
+NOVOS PERSONAGENS NA VERSÃO 2.2
+IDs para arquivos opcionais: 5 Donald Trump; 6 Dilma Rousseff;
+7 Flávio Bolsonaro; 8 Vladimir Putin; 9 Xi Jinping.
+As falas exatas estão nos arrays BEHIND e FALL de src/abc/Banter.java.
+Formato: ID-behind-N.wav e ID-fall-N.wav, com N começando em zero.
+A chegada usa os mesmos textos e índices finish-0 e finish-1 dos anteriores.
+Renan também pode ser o personagem do jogador e usar as falas de chegada.
+Não foram gerados áudios nesta atualização.
