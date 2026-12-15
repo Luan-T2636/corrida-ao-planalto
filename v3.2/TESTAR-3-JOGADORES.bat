@@ -1,6 +1,8 @@
 @echo off
 setlocal
 cd /d "%~dp0"
+call PREPARAR-JAR.bat
+if errorlevel 1 goto erro
 if not exist perfis-teste mkdir perfis-teste
 start "Servidor TCP 3.1" java -cp Labirinto-ABC-Solo.jar abc.GameServer
 timeout /t 2 /nobreak >nul

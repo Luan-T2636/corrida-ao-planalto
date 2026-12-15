@@ -16,6 +16,8 @@ Jogo de corrida em labirintos com personagens, armadilhas e modos solo e multipl
 3. Para jogar a base estável, abra `v2.3/JOGAR.bat`. Para conhecer a edição atual, abra `v3.2/JOGAR-TESTE-3.2.bat`.
 4. Para compilar o código, instale um JDK e execute `COMPILAR.bat` dentro da pasta da versão escolhida.
 
+Na primeira execução da 3.2, o iniciador reúne automaticamente as três partes do JAR em `v3.2/distribuicao/` e verifica sua integridade. Mantenha as três partes na pasta ao extrair o projeto.
+
 O código Java fica em `src/abc/`, os testes em `tests/abc/`, e as imagens e outros recursos em `resources/`. Cada pasta traz suas próprias instruções (`LEIA-ME.txt` ou `LEIA-ME-3.2.txt`).
 
 ### Controles básicos

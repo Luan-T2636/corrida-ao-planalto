@@ -1,6 +1,8 @@
 @echo off
 setlocal
 cd /d "%~dp0"
+call PREPARAR-JAR.bat
+if errorlevel 1 goto erro
 title Corrida ao Planalto - Jogador TCP 3.1
 if not "%~1"=="" goto argumentos
 echo No PC servidor: 127.0.0.1:12345

@@ -1,6 +1,8 @@
 @echo off
 setlocal
 cd /d "%~dp0"
+call PREPARAR-JAR.bat
+if errorlevel 1 goto erro
 title Corrida ao Planalto - Servidor TCP 3.1
 echo Iniciando servidor dedicado para 2 ou 3 computadores jogadores.
 echo Mantenha esta janela aberta durante a apresentacao.
